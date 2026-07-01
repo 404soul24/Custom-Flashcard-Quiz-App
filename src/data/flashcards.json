@@ -1,0 +1,7 @@
+[
+  { "id": 1, "question": "What is React?", "answer": "A JavaScript library for building user interfaces" },
+  { "id": 2, "question": "What is JSX?", "answer": "A syntax extension for JavaScript that looks like HTML" },
+  { "id": 3, "question": "What is a component?", "answer": "A reusable, self-contained piece of UI" },
+  { "id": 4, "question": "What is the virtual DOM?", "answer": "A lightweight JavaScript representation of the real DOM" },
+  { "id": 5, "question": "What is a hook?", "answer": "A function that lets you use state and lifecycle features in functional components" }
+]
