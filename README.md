@@ -1,16 +1,40 @@
-# React + Vite
+# Custom Flashcard Quiz App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive flashcard quiz app built with **React** and **Vite**. Test your knowledge with a deck of flashcards—flip, grade, skip, and track your score.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Flip cards** — click to reveal the answer
+- **Self-grade** — mark correct or incorrect after flipping
+- **Skip cards** — move on without answering
+- **Score summary** — see your results at the end
+- **Restart quiz** — shuffle and play again
 
-## React Compiler
+## Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
+Open `http://localhost:5173` in your browser.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Build
+
+```bash
+npm run build
+npm run preview
+```
+
+## Data
+
+Flashcards live in `src/data/flashcards.json`. Add or edit entries in the JSON array:
+
+```json
+{ "id": 1, "question": "What is React?", "answer": "A JavaScript library for building user interfaces" }
+```
+
+## Tech Stack
+
+- [React](https://react.dev) 19
+- [Vite](https://vite.dev) 8

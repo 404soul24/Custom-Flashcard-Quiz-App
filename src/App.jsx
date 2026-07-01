@@ -3,7 +3,7 @@ import flashcards from "./data/flashcards.json"
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-gray-100 flex items-center justify-center">
+    <div className="app">
       <Quiz cards={flashcards} onRestart={() => window.location.reload()} />
     </div>
   )
