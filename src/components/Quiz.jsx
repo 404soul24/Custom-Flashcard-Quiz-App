@@ -1,5 +1,6 @@
 import { useState } from "react"
 import Card from "./Card"
+import ScoreSummary from "./ScoreSummary"
 
 export default function Quiz({ cards, onRestart }) {
   const [currentIndex, setCurrentIndex] = useState(0)
@@ -7,7 +8,7 @@ export default function Quiz({ cards, onRestart }) {
   const [results, setResults] = useState([])
 
   if (currentIndex >= cards.length) {
-    return null
+    return <ScoreSummary results={results} onRestart={onRestart} />
   }
 
   const recordResult = (answer) => {
